@@ -7,6 +7,7 @@ Sito statico con una pagina principale per scegliere tra due proposte commercial
 - [Master](https://giusebuild.github.io/digital-studio/) — scelta visiva tra i due percorsi.
 - [Consulenza e progetti](https://giusebuild.github.io/digital-studio/generale/) — problemi aziendali, servizi, metodo e contatti.
 - [Performance commerciale B2B](https://giusebuild.github.io/digital-studio/commerciale/) — vendite perse, inefficienze del team commerciale, Revenue Operations e un caso illustrativo interattivo.
+- Pacchetti (`pacchetti/`) — bozza: sito semplice, web app e ore di formazione AI, con due demo di un noleggio inventato. Prezzi da approvare prima di pubblicare.
 - [Partner](https://giusebuild.github.io/digital-studio/partner/) — proposta di collaborazione e sviluppo commerciale per specialisti.
 
 La pagina master serve per confrontare diverse direzioni con i partner. Le pagine per i clienti utilizzano la stessa navigazione **Per chi · Servizi · Metodo · Chi siamo**, con CTA **Parliamone**; la pagina Partner ha invece la propria navigazione. Le due pagine commerciali parlano ai rispettivi clienti, senza etichette come *ipotesi*, *versione* o *simulazione*.
@@ -18,6 +19,9 @@ index.html                  Master
 generale/index.html         Consulenza e progetti
 commerciale/index.html      Revenue Operations
 partner/index.html          Professionisti e partner
+pacchetti/index.html        Pacchetti, prezzi e contatti
+pacchetti/demo-sito.html    Demo del sito semplice
+pacchetti/demo-webapp.html  Demo della web app, con stima della tariffa
 assets/master.css           Design del master, moderno e responsive
 assets/styles.css           Componenti condivisi
 assets/editorial.css        Base layout condivisa
@@ -26,6 +30,9 @@ assets/positionings.css     Layout specifici della pagina RevOps
 assets/site.js              Menu mobile e riepiloghi form
 assets/editorial.js         Preselezione delle esigenze
 assets/commerciale.js       Esempio commerciale interattivo
+assets/pacchetti.css, .js   Pagina dei pacchetti
+assets/demo.css             Grafica delle due demo
+assets/demo-tariffe.js      Catalogo e calcolo della demo web app
 assets/icon.svg             Favicon
 ```
 
