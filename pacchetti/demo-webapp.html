@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Esempio di web app per una palestra inventata: orario, prezzo e richiesta.">
+  <title>Demo Avanzato | Palestra Ventidue</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/demo.css">
+  <script src="../assets/demo-palestra.js" defer></script>
+</head>
+<body class="gym">
+  <div class="demo-note"><div class="wrap"><span>Demo di Digital Studio: attività, prezzi e recapiti sono inventati.</span><a href="index.html">Torna ai pacchetti</a></div></div>
+  <header class="top"><div class="wrap"><a class="logo" href="#inizio">Palestra Ventidue</a><nav aria-label="Menu"><a href="#orario">Orario</a><a href="#piano">Il tuo piano</a></nav></div></header>
+  <main class="wrap app" id="inizio">
+    <div>
+      <h1>Costruisci la tua settimana</h1><p class="lead">Scegli i corsi che riesci a seguire. Il prezzo si aggiorna da solo.</p>
+      <div class="filters" id="filters">
+        <fieldset><legend>Cosa ti interessa</legend><div class="pills" id="types"></div></fieldset>
+        <fieldset><legend>Quando sei libero</legend><div class="pills" id="bands"></div></fieldset>
+      </div>
+      <h2 id="orario">Orario</h2><p id="count" role="status"></p>
+      <div class="week" id="week"></div>
+    </div>
+    <aside class="quote" id="piano" aria-labelledby="quote-title">
+      <h2 id="quote-title">Il tuo piano</h2>
+      <ul id="chosen"></ul>
+      <p class="total" aria-live="polite"><span id="total">–</span> <small id="per"></small></p>
+      <label for="length">Durata<select id="length"><option value="1">1 mese</option><option value="3">3 mesi, sconto 10%</option><option value="12">12 mesi, sconto 20%</option></select></label>
+      <label for="pt">Lezioni individuali al mese<select id="pt"><option>0</option><option>1</option><option>2</option><option>4</option></select></label>
+      <table><tbody id="lines"></tbody></table>
+      <button class="btn" id="prepare" type="button">Prepara la richiesta</button>
+      <p class="fine">È una stima, non un’iscrizione: la palestra conferma posti e orari.</p>
+      <div id="request" hidden><label for="text">Ecco il messaggio che riceverebbe la palestra</label><textarea id="text" readonly></textarea><button class="btn" id="copy" type="button">Copia il messaggio</button></div>
+    </aside>
+  </main>
+</body>
+</html>
